@@ -9,6 +9,9 @@
 **Scrum diarios:** Dias Martes y Jueves 20hs
 
 ## Sprint 01 - Issues 
+* Tarea: Diseñar diagrama de Clases
+* Tarea: Definir Issues y prioridades
+* 
 
 ## Scrum Diarios
 
